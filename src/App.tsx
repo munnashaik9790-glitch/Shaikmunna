@@ -1,41 +1,42 @@
-import { ContactForm } from "./components/ContactForm";
-import { Counter } from "./components/Counter";
-import { SkillList } from "./components/SkillList";
-import { ContactInput } from "./utils/validation";
-
-const SKILLS = [
-  "React.js",
-  "JavaScript",
-  "TypeScript",
-  "HTML",
-  "CSS",
-  "Tailwind CSS",
-  "Bootstrap",
-  "Redux",
-  "Responsive Web Design",
-  "Git & GitHub",
-  "WordPress",
-  "Elementor",
-  "WooCommerce",
-  "Node.js (Basic)",
-  "Express.js (Basic)",
-  "MongoDB (Basic)",
-];
+import { CustomCursor } from "./components/CustomCursor";
+import { Loader } from "./components/Loader";
+import { Navbar } from "./components/Navbar";
+import { AuroraBackground } from "./components/AuroraBackground";
+import { Hero } from "./sections/Hero";
+import { About } from "./sections/About";
+import { Timeline } from "./sections/Timeline";
+import { Skills } from "./sections/Skills";
+import { Experience } from "./sections/Experience";
+import { Projects } from "./sections/Projects";
+import { Stats } from "./sections/Stats";
+import { Achievements } from "./sections/Achievements";
+import { Testimonials } from "./sections/Testimonials";
+import { Contact } from "./sections/Contact";
+import { Footer } from "./sections/Footer";
+import { useLenis } from "./hooks/useLenis";
 
 export default function App() {
-  const handleContact = (input: ContactInput) => {
-    console.log("Contact submitted", input);
-  };
+  useLenis();
 
   return (
-    <main className="app">
-      <header>
-        <h1>Shaik Munna</h1>
-        <p>Frontend Developer with 2.9+ years of experience.</p>
-      </header>
-      <SkillList skills={SKILLS} />
-      <Counter initial={0} min={0} max={10} />
-      <ContactForm onSubmit={handleContact} />
-    </main>
+    <>
+      <Loader />
+      <CustomCursor />
+      <AuroraBackground />
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Timeline />
+        <Skills />
+        <Experience />
+        <Projects />
+        <Stats />
+        <Achievements />
+        <Testimonials />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   );
 }
