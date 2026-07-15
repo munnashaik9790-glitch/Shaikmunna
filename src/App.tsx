@@ -3,7 +3,24 @@ import { Counter } from "./components/Counter";
 import { SkillList } from "./components/SkillList";
 import { ContactInput } from "./utils/validation";
 
-const SKILLS = ["React.js", "WordPress", "JavaScript", "HTML", "CSS", "Tailwind CSS"];
+const SKILLS = [
+  "React.js",
+  "JavaScript",
+  "TypeScript",
+  "HTML",
+  "CSS",
+  "Tailwind CSS",
+  "Bootstrap",
+  "Redux",
+  "Responsive Web Design",
+  "Git & GitHub",
+  "WordPress",
+  "Elementor",
+  "WooCommerce",
+  "Node.js (Basic)",
+  "Express.js (Basic)",
+  "MongoDB (Basic)",
+];
 
 export default function App() {
   const handleContact = (input: ContactInput) => {

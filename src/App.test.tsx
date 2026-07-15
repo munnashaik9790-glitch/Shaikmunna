@@ -7,7 +7,7 @@ describe("App", () => {
     render(<App />);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Shaik Munna");
     expect(screen.getByText(/2\.9\+ years/)).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "6 Skills" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "16 Skills" })).toBeInTheDocument();
     expect(screen.getByLabelText("contact form")).toBeInTheDocument();
   });
 });
