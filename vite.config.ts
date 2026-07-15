@@ -7,5 +7,15 @@ export default defineConfig({
     target: 'es2020',
     cssCodeSplit: true,
     sourcemap: false,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          animation: ['framer-motion', 'gsap', 'lenis'],
+          carousel: ['swiper'],
+          icons: ['react-icons'],
+          react: ['react', 'react-dom'],
+        },
+      },
+    },
   },
 })
