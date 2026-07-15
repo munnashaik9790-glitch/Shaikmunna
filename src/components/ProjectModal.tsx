@@ -15,9 +15,11 @@ export const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
     }
     window.addEventListener('keydown', onKeyDown)
     document.body.style.overflow = project ? 'hidden' : ''
+    document.documentElement.style.overflow = project ? 'hidden' : ''
     return () => {
       window.removeEventListener('keydown', onKeyDown)
       document.body.style.overflow = ''
+      document.documentElement.style.overflow = ''
     }
   }, [onClose, project])
 
@@ -32,6 +34,7 @@ export const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
           role="dialog"
           aria-modal="true"
           aria-label={`${project.title} details`}
+          data-lenis-prevent
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) onClose()
           }}
