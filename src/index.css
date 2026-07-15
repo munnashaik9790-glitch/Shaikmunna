@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-base text-slate-200 font-sans antialiased;
+  overflow-x: hidden;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+@layer components {
+  .container-px {
+    @apply mx-auto w-full max-w-6xl px-6 sm:px-8;
+  }
+  .glass {
+    @apply rounded-2xl border border-white/10 bg-white/[0.03] backdrop-blur-xl;
+  }
+  .glass-card {
+    @apply glass p-6 transition-all duration-300 hover:border-primary/40 hover:shadow-glow;
+  }
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent;
+  }
+  .chip {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-sm text-slate-300;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300;
+  }
+  .btn-primary {
+    @apply btn bg-primary text-base shadow-glow hover:shadow-[0_0_60px_-10px_rgba(0,245,255,0.7)];
+  }
+  .btn-outline {
+    @apply btn border border-white/15 text-slate-200 hover:border-primary/60 hover:text-primary;
+  }
+  .section-pad {
+    @apply py-24 sm:py-28;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #040816;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#00f5ff, #8b5cf6);
+  border-radius: 999px;
+}
+
+/* Hide native cursor on devices with a fine pointer for the custom cursor */
+@media (pointer: fine) {
+  .cursor-none-fine * {
+    cursor: none;
+  }
+}
