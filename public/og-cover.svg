@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="a" cx="0" cy="0" r="1" gradientTransform="translate(240 110) rotate(35) scale(760 580)">
+      <stop stop-color="#0d8b99"/>
+      <stop offset=".55" stop-color="#101535"/>
+      <stop offset="1" stop-color="#040816"/>
+    </radialGradient>
+    <linearGradient id="b" x1="220" y1="150" x2="900" y2="510">
+      <stop stop-color="#00f5ff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#a)"/>
+  <circle cx="1000" cy="115" r="190" fill="#8b5cf6" opacity=".14"/>
+  <circle cx="920" cy="560" r="260" fill="#00f5ff" opacity=".08"/>
+  <text x="110" y="255" fill="#fff" font-family="Arial, sans-serif" font-size="78" font-weight="700">SHAIK MUNNA</text>
+  <text x="114" y="330" fill="url(#b)" font-family="Arial, sans-serif" font-size="38" font-weight="600">SOFTWARE DEVELOPER</text>
+  <text x="114" y="400" fill="#a7b4cd" font-family="Arial, sans-serif" font-size="27">React.js · WordPress · Premium Digital Experiences</text>
+</svg>
