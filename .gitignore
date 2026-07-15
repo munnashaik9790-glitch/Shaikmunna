@@ -3,6 +3,8 @@ dist
 dist-ssr
 coverage
 *.tsbuildinfo
+test-plan.md
+test-report.md
 *.local
 .DS_Store
 *.log
